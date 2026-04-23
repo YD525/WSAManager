@@ -1,0 +1,59 @@
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.VC.db
+*.VC.opendb
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Build results
+# =========================
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# Compiled files
+# =========================
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.lib
+*.exp
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+*.tmp
+*.tlog
+
+# =========================
+# NuGet / packages（如果有）
+# =========================
+packages/
+
+# =========================
+# Windows system files
+# =========================
+Thumbs.db
+Desktop.ini
